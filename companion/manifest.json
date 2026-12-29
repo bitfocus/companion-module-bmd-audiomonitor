@@ -1,0 +1,27 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "bmd-audiomonitor",
+	"name": "bmd-audiomonitor",
+	"shortname": "AudioMonitor",
+	"description": "Controls the Blackmagic Audio Monitor",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-bmd-audiomonitor.git",
+	"bugs": "https://github.com/bitfocus/companion-module-bmd-audiomonitor/issues",
+	"maintainers": [
+		{
+			"name": "Peter Daniel"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Blackmagic Design",
+	"products": ["Audio Monitor"],
+	"keywords": ["Audio", "Monitoring", "Meter"]
+}
